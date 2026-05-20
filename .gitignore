@@ -1,0 +1,35 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.py.bak
+
+# Data and logs
+data/
+logs/
+*.log
+*.tmp
+*.temp
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build
+dist/
+build/
+coverage/
+*.egg-info/
+internal_threat_spc.egg-info/
+
+# Node
+node_modules/
+
+# Project specific
+score.json
+baseline.json
+reports/
